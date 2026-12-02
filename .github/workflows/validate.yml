@@ -1,0 +1,35 @@
+name: validate
+
+# 注意：Actions 的 runner 在美国，直连国内 CMS 大面积失败（实测 16 条只通 4 条），
+# 在这里跑测源会把好源误判成 dead。所以 CI 只做结构校验；
+# 真正的测源在 Mac 本地跑（launchd，每天 08:05），跑完直接 push 回这里。
+
+on:
+  push:
+    paths:
+      - "sub.json"
+      - "sources.json"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 校验 sub.json
+        run: |
+          python3 - <<'PY'
+          import json
+          sub = json.load(open("sub.json", encoding="utf-8"))
+          sites = sub.get("sites") or []
+          assert sub.get("spider", "") == "", "spider 必须为空（映匣不跑 jar）"
+          assert sites, "sites 不能为空"
+          for s in sites:
+              assert s.get("type") == 1, f"{s.get('name')} 不是 type:1"
+              assert str(s.get("api", "")).startswith("http"), f"{s.get('name')} api 异常"
+          ok = sum(1 for s in sites if s.get("ext") == "ok")
+          print(f"OK: {len(sites)} 条源，其中 {ok} 条标 ok")
+          src = json.load(open("sources.json", encoding="utf-8"))["sources"]
+          missing = {s["key"] for s in src} - {s["key"] for s in sites}
+          assert not missing, f"sub.json 少了源: {missing}"
+          PY

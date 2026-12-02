@@ -1,27 +1,24 @@
 {
- "updated_at": "2026-12-02 16:15:41",
- "ok": 9,
+ "updated_at": "2026-12-02 16:16:42",
+ "ok": 7,
  "total": 16,
  "detail": {
   "zys_gs": {
    "ok": true,
-   "reason": "classes=44 total=119861 play=ok",
-   "total": 119861,
+   "reason": "classes=44 total=119864 play=ok",
+   "total": 119864,
    "latest": "2026-12-02 16:10:05",
    "play": "ok"
   },
   "zys_js": {
-   "ok": true,
-   "reason": "classes=48 total=118195 play=ok",
-   "total": 118195,
-   "latest": "2026-12-02 16:12:10",
-   "play": "ok"
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
   },
   "zys_js2": {
    "ok": true,
    "reason": "classes=48 total=118195 play=ok",
    "total": 118195,
-   "latest": "2026-12-02 16:12:10",
+   "latest": "2026-12-02 16:15:11",
    "play": "ok"
   },
   "zys_jy": {
@@ -46,11 +43,11 @@
    "play": "ok"
   },
   "zys_dd": {
-   "ok": true,
-   "reason": "classes=6 total=142747 play=ok",
+   "ok": false,
+   "reason": "classes=6 total=142747 play=bytes0",
    "total": 142747,
-   "latest": "2026-12-02 16:11:04",
-   "play": "ok"
+   "latest": "2026-12-02 16:16:02",
+   "play": "bytes0"
   },
   "zys_zd": {
    "ok": false,
