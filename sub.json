@@ -12,7 +12,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_js",
@@ -24,7 +24,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_js2",
@@ -60,7 +60,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_hy",
@@ -72,7 +72,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_dd",
@@ -108,7 +108,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_bd",
@@ -120,7 +120,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_lzi",

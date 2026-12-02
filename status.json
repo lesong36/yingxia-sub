@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 08:11:23",
+ "updated_at": "2026-12-02 08:11:53",
  "ok": 5,
  "total": 16,
  "detail": {
@@ -12,8 +12,8 @@
   },
   "zys_js": {
    "ok": false,
-   "reason": "classes=48 total=118188 play=bytes0",
-   "total": 118188,
+   "reason": "classes=48 total=118191 play=bytes0",
+   "total": 118191,
    "latest": "2026-12-02 16:09:08",
    "play": "bytes0"
   },
@@ -56,7 +56,7 @@
    "ok": false,
    "reason": "classes=59 total=126600 play=404",
    "total": 126600,
-   "latest": "2026-12-02 13:44:24",
+   "latest": "2026-12-02 15:24:05",
    "play": "404"
   },
   "zys_wj": {
@@ -68,24 +68,24 @@
   },
   "zys_bd": {
    "ok": false,
-   "reason": "classes=54 total=49895 play=bytes421",
+   "reason": "classes=54 total=49895 play=bytes419",
    "total": 49895,
    "latest": "2026-12-02 16:00:14",
-   "play": "bytes421"
+   "play": "bytes419"
   },
   "zys_lzi": {
    "ok": false,
-   "reason": "classes=40 total=166575 play=bytes882",
+   "reason": "classes=40 total=166575 play=bytes881",
    "total": 166575,
    "latest": "2026-12-02 15:52:21",
-   "play": "bytes882"
+   "play": "bytes881"
   },
   "zys_bf": {
    "ok": false,
-   "reason": "classes=48 total=174009 play=bytes2334",
+   "reason": "classes=48 total=174009 play=bytes2332",
    "total": 174009,
-   "latest": "2026-12-02 16:11:07",
-   "play": "bytes2334"
+   "latest": "2026-12-02 16:11:33",
+   "play": "bytes2332"
   },
   "zys_hn": {
    "ok": true,
