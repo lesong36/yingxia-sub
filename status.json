@@ -1,0 +1,101 @@
+{
+ "updated_at": "2026-12-02 16:10:47",
+ "ok": 8,
+ "total": 16,
+ "detail": {
+  "zys_gs": {
+   "ok": true,
+   "reason": "classes=44 total=119861 play=ok",
+   "total": 119861,
+   "latest": "2026-12-02 16:06:04",
+   "play": "ok"
+  },
+  "zys_js": {
+   "ok": true,
+   "reason": "classes=48 total=118188 play=ok",
+   "total": 118188,
+   "latest": "2026-12-02 16:09:08",
+   "play": "ok"
+  },
+  "zys_js2": {
+   "ok": false,
+   "reason": "classes=48 total=118191 play=bytes0",
+   "total": 118191,
+   "latest": "2026-12-02 16:09:08",
+   "play": "bytes0"
+  },
+  "zys_jy": {
+   "ok": true,
+   "reason": "classes=44 total=119836 play=ok",
+   "total": 119836,
+   "latest": "2026-12-02 15:04:05",
+   "play": "ok"
+  },
+  "zys_hh": {
+   "ok": true,
+   "reason": "classes=48 total=118947 play=ok",
+   "total": 118947,
+   "latest": "2026-12-02 16:06:02",
+   "play": "ok"
+  },
+  "zys_hy": {
+   "ok": true,
+   "reason": "classes=44 total=118777 play=ok",
+   "total": 118777,
+   "latest": "2026-12-02 16:09:01",
+   "play": "ok"
+  },
+  "zys_dd": {
+   "ok": true,
+   "reason": "classes=6 total=142747 play=ok",
+   "total": 142747,
+   "latest": "2026-12-02 16:08:41",
+   "play": "ok"
+  },
+  "zys_zd": {
+   "ok": false,
+   "reason": "classes=59 total=126586 play=bytes0",
+   "total": 126586,
+   "latest": "2026-12-02 13:44:24",
+   "play": "bytes0"
+  },
+  "zys_wj": {
+   "ok": true,
+   "reason": "classes=63 total=126455 play=ok",
+   "total": 126455,
+   "latest": "2026-12-02 13:33:03",
+   "play": "ok"
+  },
+  "zys_bd": {
+   "ok": true,
+   "reason": "classes=54 total=49895 play=ok",
+   "total": 49895,
+   "latest": "2026-12-02 16:00:14",
+   "play": "ok"
+  },
+  "zys_lzi": {
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
+  },
+  "zys_bf": {
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
+  },
+  "zys_hn": {
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
+  },
+  "zys_ik": {
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
+  },
+  "zys_sd": {
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
+  },
+  "zys_md": {
+   "ok": false,
+   "reason": "ac=list 失败 code=None"
+  }
+ }
+}

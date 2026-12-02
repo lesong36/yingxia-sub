@@ -1,0 +1,98 @@
+{
+ "zys_gs": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=44 total=119861 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_js": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=48 total=118188 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_js2": {
+  "fails": 1,
+  "dead": false,
+  "last": "classes=48 total=118191 play=bytes0",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_jy": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=44 total=119836 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_hh": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=48 total=118947 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_hy": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=44 total=118777 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_dd": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=6 total=142747 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_zd": {
+  "fails": 1,
+  "dead": false,
+  "last": "classes=59 total=126586 play=bytes0",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_wj": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=63 total=126455 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_bd": {
+  "fails": 0,
+  "dead": false,
+  "last": "classes=54 total=49895 play=ok",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_lzi": {
+  "fails": 1,
+  "dead": false,
+  "last": "ac=list 失败 code=None",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_bf": {
+  "fails": 1,
+  "dead": false,
+  "last": "ac=list 失败 code=None",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_hn": {
+  "fails": 1,
+  "dead": false,
+  "last": "ac=list 失败 code=None",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_ik": {
+  "fails": 1,
+  "dead": false,
+  "last": "ac=list 失败 code=None",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_sd": {
+  "fails": 1,
+  "dead": false,
+  "last": "ac=list 失败 code=None",
+  "checked": "2026-12-02 16:10:47"
+ },
+ "zys_md": {
+  "fails": 1,
+  "dead": false,
+  "last": "ac=list 失败 code=None",
+  "checked": "2026-12-02 16:10:47"
+ }
+}
