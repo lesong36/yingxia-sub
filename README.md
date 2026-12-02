@@ -29,6 +29,8 @@ Mac 换 IP 后改 `~/Library/LaunchAgents/com.coty.miguvideo.plist` 里的 `mhos
 
 - `sources.json` —— 想加源/删源改这里，push 后自动重测。
 - `scripts/build.py` —— 测 `ac=list` + `ac=detail` + 首集 m3u8，写 `sub.json` / `status.json` / `state.json`。
-- 每天 06:00（北京时间）Action 自动重测；测挂的源**不会被删**，只在 `ext` 字段标 `warn` / `dead`
-  （连续失败 2 次才 dead），避免跑在美国的 runner 误判国内源。
+- 测源在**本机**跑（launchd，每天 08:05 + 开机补跑），跑完自动 commit & push。
+  大陆直连被 reset 的域名会自动退回本机代理 127.0.0.1:7897 重试，这类源标 `ok-proxy`
+  （Mac 上能用，手机没挂梯子会失败）；`warn` 是这次没测通，`dead` 是连续两次失败。
+- GitHub Actions 只做 JSON 结构校验，**不测源**：runner 在美国，16 条只通 4 条，测了会误杀。
 - `status.json` 里有每个源的 classes / total / 最新更新时间，想挑着启用就看它。

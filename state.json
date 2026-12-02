@@ -3,96 +3,96 @@
   "fails": 0,
   "dead": false,
   "last": "classes=44 total=119864 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_js": {
   "fails": 0,
   "dead": false,
   "last": "classes=48 total=118195 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_js2": {
   "fails": 0,
   "dead": false,
   "last": "classes=48 total=118195 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_jy": {
   "fails": 0,
   "dead": false,
   "last": "classes=44 total=119836 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_hh": {
   "fails": 0,
   "dead": false,
-  "last": "classes=48 total=118953 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "last": "classes=48 total=118954 play=ok",
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_hy": {
   "fails": 0,
   "dead": false,
   "last": "classes=44 total=118777 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_dd": {
   "fails": 0,
   "dead": false,
   "last": "classes=6 total=142747 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_zd": {
-  "fails": 2,
-  "dead": true,
+  "fails": 1,
+  "dead": false,
   "last": "classes=59 total=126586 play=bytes0",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_wj": {
   "fails": 0,
   "dead": false,
   "last": "classes=63 total=126455 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_bd": {
   "fails": 0,
   "dead": false,
   "last": "classes=54 total=49895 play=ok",
-  "checked": "2026-12-02 16:18:07"
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_lzi": {
-  "fails": 2,
-  "dead": true,
-  "last": "ac=list 失败 code=None",
-  "checked": "2026-12-02 16:18:07"
+  "fails": 0,
+  "dead": false,
+  "last": "classes=40 total=166575 play=ok via-proxy",
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_bf": {
-  "fails": 2,
-  "dead": true,
-  "last": "ac=list 失败 code=None",
-  "checked": "2026-12-02 16:18:07"
+  "fails": 0,
+  "dead": false,
+  "last": "classes=48 total=174009 play=ok via-proxy",
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_hn": {
-  "fails": 2,
-  "dead": true,
-  "last": "ac=list 失败 code=None",
-  "checked": "2026-12-02 16:18:07"
+  "fails": 1,
+  "dead": false,
+  "last": "ac=detail 空片单",
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_ik": {
-  "fails": 2,
-  "dead": true,
-  "last": "ac=list 失败 code=None",
-  "checked": "2026-12-02 16:18:07"
+  "fails": 0,
+  "dead": false,
+  "last": "classes=53 total=67898 play=ok via-proxy",
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_sd": {
-  "fails": 2,
-  "dead": true,
-  "last": "ac=list 失败 code=None",
-  "checked": "2026-12-02 16:18:07"
+  "fails": 0,
+  "dead": false,
+  "last": "classes=59 total=126404 play=ok via-proxy",
+  "checked": "2026-12-02 16:19:52"
  },
  "zys_md": {
-  "fails": 2,
-  "dead": true,
-  "last": "ac=list 失败 code=None",
-  "checked": "2026-12-02 16:18:07"
+  "fails": 0,
+  "dead": false,
+  "last": "classes=42 total=92752 play=ok via-proxy",
+  "checked": "2026-12-02 16:19:52"
  }
 }

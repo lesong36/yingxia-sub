@@ -96,7 +96,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "warn"
   },
   {
    "key": "zys_wj",
@@ -132,7 +132,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "ok-proxy"
   },
   {
    "key": "zys_bf",
@@ -144,7 +144,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "ok-proxy"
   },
   {
    "key": "zys_hn",
@@ -156,7 +156,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "warn"
   },
   {
    "key": "zys_ik",
@@ -168,7 +168,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "ok-proxy"
   },
   {
    "key": "zys_sd",
@@ -180,7 +180,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "ok-proxy"
   },
   {
    "key": "zys_md",
@@ -192,7 +192,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "dead"
+   "ext": "ok-proxy"
   }
  ],
  "lives": []

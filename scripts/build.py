@@ -15,17 +15,31 @@ import json, sys, os, time, subprocess, concurrent.futures as cf
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)"
 TIMEOUT = 15
+# 本机 Clash/Verge 的系统代理端口。部分 CMS 域名直连会被 reset（大陆常见），
+# 走代理就正常；能直连的仍然优先直连，因为手机上未必挂梯子。
+PROXY = os.environ.get("CMSPROXY", "http://127.0.0.1:7897")
+
+
+def _curl(url, proxy=None, t=TIMEOUT):
+    cmd = ["curl", "-sS", "--max-time", str(t), "-L", "-A", UA]
+    cmd += ["-x", proxy] if proxy else ["--noproxy", "*"]
+    cmd += [url]
+    return subprocess.run(cmd, capture_output=True).stdout
+
+
+USED_PROXY = set()
 
 
 def get(url, t=TIMEOUT):
-    p = subprocess.run(
-        ["curl", "-sS", "--max-time", str(t), "-L", "-A", UA, url],
-        capture_output=True,
-    )
+    raw = _curl(url, None, t)
+    if not raw and PROXY:
+        raw = _curl(url, PROXY, t)
+        if raw:
+            USED_PROXY.add(url)
     try:
-        return json.loads(p.stdout.decode("utf-8", "ignore")), len(p.stdout)
+        return json.loads(raw.decode("utf-8", "ignore")), len(raw)
     except Exception:
-        return None, len(p.stdout)
+        return None, len(raw)
 
 
 def jget(url, t=TIMEOUT):
@@ -49,10 +63,12 @@ def probe(src):
         pu = str(it.get("vod_play_url") or "")
         urls = [u.split("$")[-1] for u in pu.split("#") if ".m3u8" in u]
         if urls:
-            raw = subprocess.run(
-                ["curl", "-sS", "--max-time", str(TIMEOUT), "-L", "-A", UA, urls[0]],
-                capture_output=True,
-            ).stdout
+            raw = _curl(urls[0], None, TIMEOUT)
+            if raw[:7] != b"#EXTM3U" and PROXY:
+                raw2 = _curl(urls[0], PROXY, TIMEOUT)
+                if raw2[:7] == b"#EXTM3U":
+                    raw = raw2
+                    USED_PROXY.add(urls[0])
             if raw[:7] == b"#EXTM3U":
                 play = "ok"
             elif raw.lstrip()[:5] == b"<html":
@@ -63,12 +79,14 @@ def probe(src):
 
     total = lst.get("total") or 0
     latest = max([str(i.get("vod_time") or "") for i in items][:20] or [""])
+    via = " via-proxy" if (api in USED_PROXY or f"{api}{sep}ac=list&pg=1" in USED_PROXY) else ""
     return dict(
         ok=play in ("ok", "-"),
-        reason=f"classes={len(lst.get('class') or [])} total={total} play={play}",
+        reason=f"classes={len(lst.get('class') or [])} total={total} play={play}{via}",
         total=total,
         latest=latest,
         play=play,
+        proxy=bool(via),
     )
 
 
@@ -118,7 +136,8 @@ def main():
             "filterable": 1,
             "changeable": 1,
             "playerType": 1,
-            "ext": "dead" if state[s["key"]]["dead"] else ("ok" if r.get("ok") else "warn"),
+            "ext": "dead" if state[s["key"]]["dead"]
+                   else ("ok-proxy" if r.get("ok") and r.get("proxy") else ("ok" if r.get("ok") else "warn")),
         })
 
     sub = {
