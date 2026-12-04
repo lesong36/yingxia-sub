@@ -197,12 +197,12 @@
  ],
  "lives": [
   {
-   "name": "咪咕直播（HLS-only·279条）",
+   "name": "咪咕直播（498条·HLS）",
    "type": 0,
-   "url": "http://192.168.0.108:1234/hls.m3u",
+   "url": "http://192.168.0.112:1234/playlist.m3u",
    "playerType": 1,
    "timeout": 20,
-   "epg": "http://192.168.0.108:1234/playback.xml"
+   "epg": "http://192.168.0.112:1234/playback.xml"
   }
  ]
 }
