@@ -2,9 +2,9 @@
  "note": "直播源（TVBox / 影视仓 / 映匣 通用）。咪咕走本机签名服务，地址随 Mac 的局域网 IP 变，换网络记得改这里。",
  "lives": [
   {
-   "name": "咪咕直播（现签·127台+体育赛程）",
+   "name": "咪咕直播（HLS-only·279条）",
    "type": 0,
-   "url": "http://192.168.0.108:1234/playlist.m3u",
+   "url": "http://192.168.0.108:1234/hls.m3u",
    "playerType": 1,
    "timeout": 20,
    "epg": "http://192.168.0.108:1234/playback.xml"

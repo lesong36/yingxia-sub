@@ -197,9 +197,9 @@
  ],
  "lives": [
   {
-   "name": "咪咕直播（现签·127台+体育赛程）",
+   "name": "咪咕直播（HLS-only·279条）",
    "type": 0,
-   "url": "http://192.168.0.108:1234/playlist.m3u",
+   "url": "http://192.168.0.108:1234/hls.m3u",
    "playerType": 1,
    "timeout": 20,
    "epg": "http://192.168.0.108:1234/playback.xml"
