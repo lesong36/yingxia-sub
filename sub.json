@@ -84,7 +84,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "ok"
   },
   {
    "key": "zys_zd",
@@ -120,7 +120,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "ok"
+   "ext": "warn"
   },
   {
    "key": "zys_lzi",
@@ -195,5 +195,14 @@
    "ext": "ok-proxy"
   }
  ],
- "lives": []
+ "lives": [
+  {
+   "name": "咪咕直播（现签·453台）",
+   "type": 0,
+   "url": "http://192.168.0.108:1234/interface.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://192.168.0.108:1234/playback.xml"
+  }
+ ]
 }
