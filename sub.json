@@ -84,7 +84,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "ok"
   },
   {
    "key": "zys_zd",
@@ -144,7 +144,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "ok-proxy"
   },
   {
    "key": "zys_hn",
