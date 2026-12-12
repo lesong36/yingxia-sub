@@ -84,7 +84,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "warn"
+   "ext": "dead"
   },
   {
    "key": "zys_zd",
@@ -120,7 +120,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "ok"
+   "ext": "warn"
   },
   {
    "key": "zys_lzi",
