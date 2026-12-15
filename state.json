@@ -2,97 +2,97 @@
  "zys_gs": {
   "fails": 0,
   "dead": false,
-  "last": "classes=44 total=120860 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=44 total=120945 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_js": {
   "fails": 0,
   "dead": false,
-  "last": "classes=48 total=119191 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=48 total=119276 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_js2": {
   "fails": 0,
   "dead": false,
-  "last": "classes=48 total=119191 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=48 total=119276 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_jy": {
   "fails": 0,
   "dead": false,
-  "last": "classes=44 total=120845 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=44 total=120930 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_hh": {
   "fails": 0,
   "dead": false,
-  "last": "classes=48 total=119950 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=48 total=120035 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_hy": {
   "fails": 0,
   "dead": false,
-  "last": "classes=44 total=119784 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=44 total=119869 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_dd": {
   "fails": 0,
   "dead": false,
-  "last": "classes=6 total=144949 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=6 total=145123 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_zd": {
   "fails": 0,
   "dead": false,
-  "last": "classes=59 total=127044 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=59 total=127133 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_wj": {
   "fails": 0,
   "dead": false,
-  "last": "classes=63 total=127245 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=63 total=127349 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_bd": {
   "fails": 0,
   "dead": false,
-  "last": "classes=54 total=50044 play=ok",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=54 total=50069 play=ok",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_lzi": {
   "fails": 0,
   "dead": false,
-  "last": "classes=40 total=168282 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=40 total=168367 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_bf": {
   "fails": 0,
   "dead": false,
-  "last": "classes=48 total=175256 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=48 total=175345 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_hn": {
   "fails": 0,
   "dead": false,
-  "last": "classes=44 total=120266 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=44 total=120351 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_ik": {
   "fails": 0,
   "dead": false,
-  "last": "classes=53 total=68033 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=53 total=68042 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_sd": {
   "fails": 0,
   "dead": false,
-  "last": "classes=59 total=126856 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=59 total=126943 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  },
  "zys_md": {
   "fails": 0,
   "dead": false,
-  "last": "classes=42 total=93305 play=ok via-proxy",
-  "checked": "2026-12-14 08:05:38"
+  "last": "classes=42 total=93351 play=ok via-proxy",
+  "checked": "2026-12-15 08:05:38"
  }
 }
