@@ -168,7 +168,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "ok-proxy"
+   "ext": "warn"
   },
   {
    "key": "zys_sd",
@@ -192,7 +192,7 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 1,
-   "ext": "ok"
+   "ext": "ok-proxy"
   }
  ],
  "lives": [
